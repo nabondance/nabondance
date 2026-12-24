@@ -25,5 +25,7 @@ jobs:
           display-file: 'README.md'
           file-format: 'html'
           card-path: './TS-cards'
+          card-style: 'modern'
+          card-resolution: 'xhigh'
           show-skill-number: 4
           show-skill-theme: 'winter'
