@@ -28,5 +28,6 @@ jobs:
           card-style: 'modern'
           card-resolution: 'xhigh'
           card-background: 'transparent'
+          show-agentblazer: 'visible'
           show-skill-number: 4
           show-skill-theme: 'winter'
