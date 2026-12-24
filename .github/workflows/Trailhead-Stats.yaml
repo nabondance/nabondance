@@ -27,5 +27,6 @@ jobs:
           card-path: './TS-cards'
           card-style: 'modern'
           card-resolution: 'xhigh'
+          card-background: 'transparent'
           show-skill-number: 4
           show-skill-theme: 'winter'
