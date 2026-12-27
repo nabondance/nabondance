@@ -6,7 +6,7 @@ const EMOJI_BASE =
   "https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/";
 const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 // Keep in sync with the flags on nabondance.me (src/app/talks/page.tsx).
-const LANGUAGES = ["en", "fr"];
+const FLAGS = { en: "🇬🇧", fr: "🇫🇷" };
 const START = "<!--TALKS:start-->";
 const END = "<!--TALKS:end-->";
 
@@ -15,8 +15,8 @@ const { events, talks } = JSON.parse(readFileSync("talks.json", "utf8"));
 const escape = (text) =>
   text.replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;").replaceAll('"', "&quot;");
 
-const emoji = (path) =>
-  `<img src="${EMOJI_BASE}${encodeURI(path)}.png" alt="${path.split("/").pop()}" width="25" height="25" />`;
+const emoji = (path, size, attributes = "") =>
+  `<img src="${EMOJI_BASE}${encodeURI(path)}.png" alt="${path.split("/").pop()}" width="${size}" height="${size}"${attributes} />`;
 
 const link = (href, text) => `<a href="${escape(href)}">${escape(text)}</a>`;
 
@@ -27,26 +27,29 @@ const renderTalk = (talk, index) => {
   const match = /^(\d{4})(?:-(0[1-9]|1[0-2]))?$/.exec(talk.date ?? "");
   if (!match) throw new Error(`${where}: date must be YYYY or YYYY-MM, got "${talk.date}"`);
   if (!talk.slides && !talk.repo) throw new Error(`${where}: needs slides or repo`);
-  if (!LANGUAGES.includes(talk.lang)) {
-    throw new Error(`${where}: lang must be one of ${LANGUAGES.join(", ")}, got "${talk.lang}"`);
+  if (!FLAGS[talk.lang]) {
+    throw new Error(`${where}: lang must be one of ${Object.keys(FLAGS).join(", ")}, got "${talk.lang}"`);
   }
 
   const [, year, month] = match;
-  const when = [month && MONTHS[Number(month) - 1], year.slice(2)].filter(Boolean).join(" ");
-  let line = `${emoji(event.emoji)} At ${escape(event.name)} ${when}: `;
-  line += link(talk.slides ?? talk.repo, talk.title);
-  if (talk.slides && talk.repo) line += `  ${emoji("Objects/Laptop")} ${link(talk.repo, "code")}`;
-  if (talk.video) line += `  ${emoji("Objects/Film Projector")} ${link(talk.video, "video")}`;
-  return `    <li>${line}</li>`;
+  const when = [month && MONTHS[Number(month) - 1], year].filter(Boolean).join(" ");
+  const icon = (path) => emoji(path, 18, ' align="absmiddle"');
+  const links = [
+    talk.slides && `${icon("Objects/Bar Chart")}&nbsp;${link(talk.slides, "slides")}`,
+    talk.repo && `${icon("Objects/Laptop")}&nbsp;${link(talk.repo, "code")}`,
+    talk.video && `${icon("Objects/Film Projector")}&nbsp;${link(talk.video, "video")}`,
+  ].filter(Boolean);
+  return [
+    "  <tr>",
+    `    <td width="40">${emoji(event.emoji, 40)}</td>`,
+    `    <td><b>${link(talk.slides ?? talk.repo, talk.title)}</b><br><sub>${escape(event.name)} · ${when} · ${FLAGS[talk.lang]}</sub></td>`,
+    `    <td width="68" nowrap>${links.join("<br>")}</td>`,
+    "  </tr>",
+  ].join("\n");
 };
 
-const block = [
-  START,
-  '<ul style="list-style-type: none;">',
-  ...talks.map(renderTalk),
-  "</ul>",
-  END,
-].join("\n");
+// talks.json is oldest first; the README shows the latest talk first.
+const block = [START, "<table>", ...talks.map(renderTalk).reverse(), "</table>", END].join("\n");
 
 const readme = readFileSync("README.md", "utf8");
 const start = readme.indexOf(START);
