@@ -27,84 +27,33 @@
     <li><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Camping.png" alt="Camping" width="25" height="25" /> All Star Ranger</li>
 </ul>
 
+<h2><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Megaphone.png" alt="Megaphone" width="25" height="25" />
+ My Talks</h2>
+<!--TALKS:start-->
+<p>
+<a href="https://speakerdeck.com/nabondance/dev-group-paris-octobre-26-agentforce-siforce-claudeforce-slackbot-dot-dot-dot-on-sy-retrouve"><img src="talk-cards/2026-10-paris-dev-group-agentforce-siforce-claudeforce-slackbot-on-sy-retrouve.svg" alt="Agentforce, SIforce, Claudeforce, Slackbot… on s'y retrouve ? (Paris Developer Group, Oct 2026)" width="394" /></a>
+<a href="https://speakerdeck.com/nabondance/dev-group-paris-july-26-sans-tests-vos-agents-ne-sont-pas-fiables"><img src="talk-cards/2026-07-paris-dev-group-sans-tests-vos-agents-ne-sont-pas-fiables.svg" alt="Sans tests, vos agents ne sont pas fiables (Paris Developer Group, Jul 2026)" width="394" /></a>
+<a href="https://speakerdeck.com/nabondance/lia-en-entreprise-derriere-chaque-interaction"><img src="talk-cards/2026-vivatech-lia-en-entreprise-derriere-chaque-interaction.svg" alt="L'IA en entreprise: Derrière chaque interaction (Viva Tech, 2026)" width="394" /></a>
+<a href="https://speakerdeck.com/nabondance/personne-ne-voit-ton-trailhead-on-en-parle"><img src="talk-cards/2026-awt-paris-personne-ne-voit-ton-trailhead-on-en-parle.svg" alt="Personne ne voit ton Trailhead. On en parle ? (Agentforce World Tour Paris, 2026)" width="394" /></a>
+<a href="https://speakerdeck.com/nabondance/sans-tests-vos-agents-ne-sont-pas-fiables"><img src="talk-cards/2026-awt-paris-sans-tests-vos-agents-ne-sont-pas-fiables.svg" alt="Sans tests, vos agents ne sont pas fiables (Agentforce World Tour Paris, 2026)" width="394" /></a>
+<a href="https://github.com/Think2Corp/AgentforceCICD"><img src="talk-cards/2026-irish-dreamin-agentforce-devops-state-of-the-art.svg" alt="Agentforce DevOps: state of the art (Irish Dreamin', 2026)" width="394" /></a>
+<a href="https://docs.google.com/presentation/d/1Pf7mAgvoYRTwqWfKbJOCKnct8dvUM7hB"><img src="talk-cards/2025-ftd-technical-lead-vs-technical-architect.svg" alt="Technical Lead vs. Technical Architect (French Touch Dreamin', 2025)" width="394" /></a>
+<a href="https://github.com/Think2Corp/AgentforceCICD"><img src="talk-cards/2025-11-paris-dev-group-une-cicd-pour-vos-agentforce.svg" alt="Une CI/CD pour vos Agentforce (Paris Developer Group, Nov 2025)" width="394" /></a>
+<a href="https://docs.google.com/presentation/d/1Cp8LgziJYecyesMwVbToL-1YvisGv116NYOLqZ1Ko9I/edit"><img src="talk-cards/2025-dreamforce-personal-branding-for-trailblazers.svg" alt="Personal Branding for Trailblazers (Dreamforce, 2025)" width="394" /></a>
+<a href="https://speakerdeck.com/nabondance/vivatech2025-salesforce-dans-notre-quotidien"><img src="talk-cards/2025-vivatech-salesforce-dans-notre-quotidien.svg" alt="Salesforce dans notre quotidien (Viva Tech, 2025)" width="394" /></a>
+<a href="https://github.com/Think2Corp/AgentforceWorldTour25"><img src="talk-cards/2025-awt-paris-agentforce-cli-creer-un-agent-depuis-votre-terminal.svg" alt="Agentforce CLI: Créer un agent depuis votre terminal (Agentforce World Tour Paris, 2025)" width="394" /></a>
+<a href="https://speakerdeck.com/nabondance/frenchtouchdreamin-elevate-your-devops-how-scratch-orgs-pools-fit-into-your-salesforce-strategy"><img src="talk-cards/2023-ftd-how-scratch-orgs-pools-fit-into-your-salesforce-strategy.svg" alt="How Scratch Orgs Pools Fit Into Your Salesforce Strategy (French Touch Dreamin', 2023)" width="394" /></a>
+<a href="https://speakerdeck.com/nabondance/frenchtouchdreamin-real-data-in-dev-environment-from-myth-to-reality"><img src="talk-cards/2022-ftd-real-data-in-dev-environment.svg" alt="Real data in dev environment (French Touch Dreamin', 2022)" width="394" /></a>
+</p>
+<p><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Film%20Projector.png" alt="Film Projector" width="25" height="25" /> Replays: <a href="https://www.youtube.com/watch?v=d0er1JVcqvY">Une CI/CD pour vos Agentforce</a> · <a href="https://www.youtube.com/watch?v=09WEqN1emIM">How Scratch Orgs Pools Fit Into Your Salesforce Strategy</a> · <a href="https://www.youtube.com/watch?v=skFz7WMMnsE">Real data in dev environment</a></p>
+<!--TALKS:end-->
+
 <h2><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/High%20Voltage.png" alt="High Voltage" width="25" height="25" />
   Current open source projects</h2>
 <ul style="list-style-type: none;">
   <li><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Fire.png" alt="Fire" width="25" height="25" /> <a href="https://thb.nabondance.me">Trailhead-Banner</a>: a website to generate your LinkedIn banner based on your Trailhead stats</li>
   <li><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Droplet.png" alt="Droplet" width="25" height="25" /> <a href="https://github.com/nabondance/Trailhead-Stats">Trailhead-Stats</a>: a GH Action to bring Trailhead into GitHub profile Readme (see below)</li>
 </ul>
-
-<h2><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Megaphone.png" alt="Megaphone" width="25" height="25" />
- My Talks</h2>
-<!--TALKS:start-->
-<table>
-  <tr>
-    <td width="40"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Food/Sandwich.png" alt="Sandwich" width="40" height="40" /></td>
-    <td><b><a href="https://speakerdeck.com/nabondance/dev-group-paris-octobre-26-agentforce-siforce-claudeforce-slackbot-dot-dot-dot-on-sy-retrouve">Agentforce, SIforce, Claudeforce, Slackbot… on s'y retrouve ?</a></b><br><sub>Paris Developer Group · Oct 2026 · 🇫🇷</sub></td>
-    <td width="68" nowrap><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Bar%20Chart.png" alt="Bar Chart" width="18" height="18" align="absmiddle" />&nbsp;<a href="https://speakerdeck.com/nabondance/dev-group-paris-octobre-26-agentforce-siforce-claudeforce-slackbot-dot-dot-dot-on-sy-retrouve">slides</a></td>
-  </tr>
-  <tr>
-    <td width="40"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Food/Sandwich.png" alt="Sandwich" width="40" height="40" /></td>
-    <td><b><a href="https://speakerdeck.com/nabondance/dev-group-paris-july-26-sans-tests-vos-agents-ne-sont-pas-fiables">Sans tests, vos agents ne sont pas fiables</a></b><br><sub>Paris Developer Group · Jul 2026 · 🇫🇷</sub></td>
-    <td width="68" nowrap><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Bar%20Chart.png" alt="Bar Chart" width="18" height="18" align="absmiddle" />&nbsp;<a href="https://speakerdeck.com/nabondance/dev-group-paris-july-26-sans-tests-vos-agents-ne-sont-pas-fiables">slides</a></td>
-  </tr>
-  <tr>
-    <td width="40"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Food/Bottle%20with%20Popping%20Cork.png" alt="Bottle with Popping Cork" width="40" height="40" /></td>
-    <td><b><a href="https://speakerdeck.com/nabondance/lia-en-entreprise-derriere-chaque-interaction">L'IA en entreprise: Derrière chaque interaction</a></b><br><sub>Viva Tech · 2026 · 🇫🇷</sub></td>
-    <td width="68" nowrap><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Bar%20Chart.png" alt="Bar Chart" width="18" height="18" align="absmiddle" />&nbsp;<a href="https://speakerdeck.com/nabondance/lia-en-entreprise-derriere-chaque-interaction">slides</a></td>
-  </tr>
-  <tr>
-    <td width="40"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Food/Croissant.png" alt="Croissant" width="40" height="40" /></td>
-    <td><b><a href="https://speakerdeck.com/nabondance/personne-ne-voit-ton-trailhead-on-en-parle">Personne ne voit ton Trailhead. On en parle ?</a></b><br><sub>Agentforce World Tour Paris · 2026 · 🇫🇷</sub></td>
-    <td width="68" nowrap><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Bar%20Chart.png" alt="Bar Chart" width="18" height="18" align="absmiddle" />&nbsp;<a href="https://speakerdeck.com/nabondance/personne-ne-voit-ton-trailhead-on-en-parle">slides</a></td>
-  </tr>
-  <tr>
-    <td width="40"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Food/Croissant.png" alt="Croissant" width="40" height="40" /></td>
-    <td><b><a href="https://speakerdeck.com/nabondance/sans-tests-vos-agents-ne-sont-pas-fiables">Sans tests, vos agents ne sont pas fiables</a></b><br><sub>Agentforce World Tour Paris · 2026 · 🇫🇷</sub></td>
-    <td width="68" nowrap><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Bar%20Chart.png" alt="Bar Chart" width="18" height="18" align="absmiddle" />&nbsp;<a href="https://speakerdeck.com/nabondance/sans-tests-vos-agents-ne-sont-pas-fiables">slides</a></td>
-  </tr>
-  <tr>
-    <td width="40"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Four%20Leaf%20Clover.png" alt="Four Leaf Clover" width="40" height="40" /></td>
-    <td><b><a href="https://github.com/Think2Corp/AgentforceCICD">Agentforce DevOps: state of the art</a></b><br><sub>Irish Dreamin' · 2026 · 🇬🇧</sub></td>
-    <td width="68" nowrap><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Laptop.png" alt="Laptop" width="18" height="18" align="absmiddle" />&nbsp;<a href="https://github.com/Think2Corp/AgentforceCICD">code</a></td>
-  </tr>
-  <tr>
-    <td width="40"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Food/Baguette%20Bread.png" alt="Baguette Bread" width="40" height="40" /></td>
-    <td><b><a href="https://docs.google.com/presentation/d/1Pf7mAgvoYRTwqWfKbJOCKnct8dvUM7hB">Technical Lead vs. Technical Architect</a></b><br><sub>French Touch Dreamin' · 2025 · 🇬🇧</sub></td>
-    <td width="68" nowrap><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Bar%20Chart.png" alt="Bar Chart" width="18" height="18" align="absmiddle" />&nbsp;<a href="https://docs.google.com/presentation/d/1Pf7mAgvoYRTwqWfKbJOCKnct8dvUM7hB">slides</a></td>
-  </tr>
-  <tr>
-    <td width="40"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Food/Sandwich.png" alt="Sandwich" width="40" height="40" /></td>
-    <td><b><a href="https://github.com/Think2Corp/AgentforceCICD">Une CI/CD pour vos Agentforce</a></b><br><sub>Paris Developer Group · Nov 2025 · 🇫🇷</sub></td>
-    <td width="68" nowrap><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Laptop.png" alt="Laptop" width="18" height="18" align="absmiddle" />&nbsp;<a href="https://github.com/Think2Corp/AgentforceCICD">code</a><br><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Film%20Projector.png" alt="Film Projector" width="18" height="18" align="absmiddle" />&nbsp;<a href="https://www.youtube.com/watch?v=d0er1JVcqvY">video</a></td>
-  </tr>
-  <tr>
-    <td width="40"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Food/Bagel.png" alt="Bagel" width="40" height="40" /></td>
-    <td><b><a href="https://docs.google.com/presentation/d/1Cp8LgziJYecyesMwVbToL-1YvisGv116NYOLqZ1Ko9I/edit">Personal Branding for Trailblazers</a></b><br><sub>Dreamforce · 2025 · 🇬🇧</sub></td>
-    <td width="68" nowrap><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Bar%20Chart.png" alt="Bar Chart" width="18" height="18" align="absmiddle" />&nbsp;<a href="https://docs.google.com/presentation/d/1Cp8LgziJYecyesMwVbToL-1YvisGv116NYOLqZ1Ko9I/edit">slides</a></td>
-  </tr>
-  <tr>
-    <td width="40"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Food/Bottle%20with%20Popping%20Cork.png" alt="Bottle with Popping Cork" width="40" height="40" /></td>
-    <td><b><a href="https://speakerdeck.com/nabondance/vivatech2025-salesforce-dans-notre-quotidien">Salesforce dans notre quotidien</a></b><br><sub>Viva Tech · 2025 · 🇫🇷</sub></td>
-    <td width="68" nowrap><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Bar%20Chart.png" alt="Bar Chart" width="18" height="18" align="absmiddle" />&nbsp;<a href="https://speakerdeck.com/nabondance/vivatech2025-salesforce-dans-notre-quotidien">slides</a></td>
-  </tr>
-  <tr>
-    <td width="40"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Food/Croissant.png" alt="Croissant" width="40" height="40" /></td>
-    <td><b><a href="https://github.com/Think2Corp/AgentforceWorldTour25">Agentforce CLI: Créer un agent depuis votre terminal</a></b><br><sub>Agentforce World Tour Paris · 2025 · 🇫🇷</sub></td>
-    <td width="68" nowrap><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Laptop.png" alt="Laptop" width="18" height="18" align="absmiddle" />&nbsp;<a href="https://github.com/Think2Corp/AgentforceWorldTour25">code</a></td>
-  </tr>
-  <tr>
-    <td width="40"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Food/Baguette%20Bread.png" alt="Baguette Bread" width="40" height="40" /></td>
-    <td><b><a href="https://speakerdeck.com/nabondance/frenchtouchdreamin-elevate-your-devops-how-scratch-orgs-pools-fit-into-your-salesforce-strategy">How Scratch Orgs Pools Fit Into Your Salesforce Strategy</a></b><br><sub>French Touch Dreamin' · 2023 · 🇬🇧</sub></td>
-    <td width="68" nowrap><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Bar%20Chart.png" alt="Bar Chart" width="18" height="18" align="absmiddle" />&nbsp;<a href="https://speakerdeck.com/nabondance/frenchtouchdreamin-elevate-your-devops-how-scratch-orgs-pools-fit-into-your-salesforce-strategy">slides</a><br><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Film%20Projector.png" alt="Film Projector" width="18" height="18" align="absmiddle" />&nbsp;<a href="https://www.youtube.com/watch?v=09WEqN1emIM">video</a></td>
-  </tr>
-  <tr>
-    <td width="40"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Food/Baguette%20Bread.png" alt="Baguette Bread" width="40" height="40" /></td>
-    <td><b><a href="https://speakerdeck.com/nabondance/frenchtouchdreamin-real-data-in-dev-environment-from-myth-to-reality">Real data in dev environment</a></b><br><sub>French Touch Dreamin' · 2022 · 🇬🇧</sub></td>
-    <td width="68" nowrap><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Bar%20Chart.png" alt="Bar Chart" width="18" height="18" align="absmiddle" />&nbsp;<a href="https://speakerdeck.com/nabondance/frenchtouchdreamin-real-data-in-dev-environment-from-myth-to-reality">slides</a><br><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Film%20Projector.png" alt="Film Projector" width="18" height="18" align="absmiddle" />&nbsp;<a href="https://www.youtube.com/watch?v=skFz7WMMnsE">video</a></td>
-  </tr>
-</table>
-<!--TALKS:end-->
 
 <h2><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Activities/Teddy%20Bear.png" alt="Teddy Bear" width="25" height="25" />
   My Trailhead Stats</h2>
