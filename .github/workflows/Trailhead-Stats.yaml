@@ -25,6 +25,7 @@ jobs:
           display-file: 'README.md'
           file-format: 'html'
           card-path: './TS-cards'
+          card-branch: 'trailhead-cards' # single commit, so the old PNGs do not pile up
           card-style: 'modern'
           card-resolution: 'xhigh'
           card-background: 'transparent'
