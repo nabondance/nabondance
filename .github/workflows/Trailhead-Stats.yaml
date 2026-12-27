@@ -24,10 +24,24 @@ jobs:
           display-type: 'card'
           display-file: 'README.md'
           file-format: 'html'
-          card-path: './TS-cards'
+          card-path: './dist'
+          commit: false # the cards go to their own branch, see the next step
           card-style: 'modern'
           card-resolution: 'xhigh'
           card-background: 'transparent'
           show-agentblazer: 'visible'
           show-skill-number: 4
           show-skill-theme: 'winter'
+
+      # The branch holds a single commit, replaced at each run (force-push), so
+      # the old PNGs do not pile up in the history. README.md reads the cards
+      # from https://raw.githubusercontent.com/nabondance/nabondance/trailhead-cards/<file>
+      # Not the "output" branch: snake.yaml overwrites it entirely every day.
+      - name: Push the cards to the trailhead-cards branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: trailhead-cards
+          build_dir: dist
+          commit_message: Update Trailhead cards
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
