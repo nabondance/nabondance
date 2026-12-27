@@ -100,10 +100,17 @@ const renderCard = (talk, image) => {
 `;
 };
 
-const loadEmoji = async (path) => {
+// raw.githubusercontent.com sometimes answers 429 or 5xx: retry those before failing.
+const loadEmoji = async (path, attempt = 1) => {
   const response = await fetch(emojiUrl(path));
-  if (!response.ok) throw new Error(`emoji "${path}": HTTP ${response.status}`);
-  return `data:image/png;base64,${Buffer.from(await response.arrayBuffer()).toString("base64")}`;
+  if (response.ok) {
+    return `data:image/png;base64,${Buffer.from(await response.arrayBuffer()).toString("base64")}`;
+  }
+  if (attempt === 5 || (response.status !== 429 && response.status < 500)) {
+    throw new Error(`emoji "${path}": HTTP ${response.status}`);
+  }
+  await new Promise((resolve) => setTimeout(resolve, 1000 * 2 ** attempt));
+  return loadEmoji(path, attempt + 1);
 };
 
 // talks.json is oldest first; the README shows the latest talk first.
