@@ -68,34 +68,32 @@ const parseTalk = (talk, index) => {
 
 const renderCard = (talk, image) => {
   const lines = wrap(talk.title);
-  const top = lines.length === 1 ? 63 : 53;
-  const title = lines.map((line, i) => `<tspan x="88" y="${top + i * 21}">${escape(line)}</tspan>`).join("");
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="394" height="118" viewBox="0 0 394 118">
+  const top = lines.length === 1 ? 33 : 24; // baseline of the first text line
+  const title = lines.map((line, i) => `<tspan x="72" y="${top + 20 + i * 19}">${escape(line)}</tspan>`).join("");
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="394" height="78" viewBox="0 0 394 78">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="${talk.colors[0]}"/><stop offset="1" stop-color="${talk.colors[1]}"/></linearGradient>
     <radialGradient id="glow"><stop stop-color="#fff" stop-opacity=".28"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
-    <clipPath id="card"><rect x="3" y="3" width="388" height="112" rx="16"/></clipPath>
+    <clipPath id="card"><rect x="3" y="3" width="388" height="72" rx="14"/></clipPath>
   </defs>
   <style>
     text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; fill: #fff }
-    .title { font-size: 16.5px; font-weight: 700 }
+    .title { font-size: 16px; font-weight: 700 }
     .small { font-size: 12px }
     .emoji { animation: float 4s ease-in-out infinite }
-    @keyframes float { 50% { transform: translateY(-5px) } }
+    @keyframes float { 50% { transform: translateY(-3px) } }
     @media (prefers-reduced-motion: reduce) { .emoji { animation: none } }
   </style>
   <g clip-path="url(#card)">
-    <rect width="394" height="118" fill="url(#bg)"/>
-    <circle cx="46" cy="59" r="70" fill="url(#glow)"/>
-    <circle cx="372" cy="8" r="62" fill="#fff" opacity=".06"/>
-    <circle cx="340" cy="122" r="44" fill="#fff" opacity=".05"/>
+    <rect width="394" height="78" fill="url(#bg)"/>
+    <circle cx="38" cy="39" r="56" fill="url(#glow)"/>
+    <circle cx="376" cy="4" r="48" fill="#fff" opacity=".06"/>
+    <circle cx="336" cy="84" r="34" fill="#fff" opacity=".05"/>
   </g>
-  <image class="emoji" x="18" y="32" width="56" height="56" href="${image}"/>
-  <text class="small" x="88" y="29" font-weight="600">${escape(talk.eventName)}</text>
-  <text class="small" x="376" y="29" text-anchor="end">${talk.when}</text>
+  <image class="emoji" x="16" y="18" width="44" height="44" href="${image}"/>
+  <text class="small" x="72" y="${top}"><tspan font-weight="600">${escape(talk.eventName)}</tspan> · ${talk.when} · ${talk.lang.toUpperCase()}</text>
+  <text class="small" x="378" y="${top}" text-anchor="end" font-weight="600">${talk.slides ? "Slides" : "Code"} →</text>
   <text class="title">${title}</text>
-  <text class="small" x="88" y="100">${talk.lang.toUpperCase()}</text>
-  <text class="small" x="376" y="100" text-anchor="end" font-weight="600">${talk.slides ? "Slides" : "Code"} →</text>
 </svg>
 `;
 };
